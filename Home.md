@@ -22,4 +22,4 @@ Algorithms
 
 Utilities
 
-Exceptions
+[Exceptions](https://github.com/HZDR-FWDF/GLADOS/wiki/CUDA-exceptions)
