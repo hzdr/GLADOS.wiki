@@ -21,3 +21,5 @@ Synchronization policies
 Algorithms
 
 Utilities
+
+Exceptions
