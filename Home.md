@@ -8,4 +8,6 @@ Welcome to the GLADOS wiki!
 
 ## Memory pool
 
+[Using the memory pool](https://github.com/HZDR-FWDF/GLADOS/wiki/Using-the-memory-pool)
+
 ## CUDA abstraction layer 
