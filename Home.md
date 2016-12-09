@@ -23,3 +23,13 @@ Algorithms
 Utilities
 
 [Exceptions](https://github.com/HZDR-FWDF/GLADOS/wiki/CUDA-exceptions)
+
+## cuFFT C++ layer
+
+Plans
+
+Exceptions
+
+## cuSPARSE C++ layer
+
+Exceptions
