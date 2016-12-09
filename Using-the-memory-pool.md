@@ -42,6 +42,7 @@ To release the managed memory, call ``release``:
 // calls the actual allocators memory free functions
 alloc.release();
 ```
+Note that the managed memory is **NOT** automatically freed upon ``memory_pool``'s destruction - the user **MUST** call ``release`` once the pool is no longer needed.
 
 ## Important notes
 
