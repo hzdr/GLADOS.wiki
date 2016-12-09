@@ -1,6 +1,6 @@
 ## Philosophy
 
-Each GLADOS pipeline is a connection of stages. A single GLADOS stage runs in its own thread and has an I/O interface for communication with other stages. The input side of a single stage can be adressed by multiple predecessors, the output side transfers a data set to exactly one successor stage.
+Each [GLADOS pipeline](https://github.com/HZDR-FWDF/GLADOS/wiki/Using-pipelines) is a connection of stages. A single GLADOS stage runs in its own thread and has an I/O interface for communication with other stages. The input side of a single stage can be adressed by multiple predecessors, the output side transfers a data set to exactly one successor stage.
 
 GLADOS stages define a ``run`` function which encapsulates the actual implementation for this stage. They make no assumptions about the implementation itself apart from the restrictions which are mentioned below.
 
@@ -29,7 +29,7 @@ Additionally, the following function signatures have to be defined in the ``publ
 
 An intermediate stage takes data from a predecessor stage, processes the data and then passes it to its successor stage.
 
-```
+```C++
 #include <cstdint>
 #include <functional>
 #include <vector>
@@ -60,7 +60,7 @@ class some_stage
 
 Usually the first stage in a pipeline, a source stage loads or generates the data passed into the pipeline. In most cases it does not need an ``input_type``.
 
-```
+```C++
 #include <functional>
 #include <string>
 #include <vector>
@@ -90,7 +90,7 @@ class source_stage
 
 Usually the last stage in a pipeline, a sink stage saves the processed data. In most cases it does not need an ``output_type``.
 
-```
+```C++
 #include <functional>
 #include <string>
 #include <vector>
