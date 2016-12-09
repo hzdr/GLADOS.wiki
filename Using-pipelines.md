@@ -44,6 +44,13 @@ auto d2h = pipeline.make_stage<device2host>(/* params */);
 auto sink = pipeline.make_stage<sink_stage>(/* params */);
 ```
 
+If you want to pass an input limit to one or more stages (input of data will result in blocking the calling thread), define a variable of type ``std::size_t`` and pass it as first parameter to ``make_stage``:
+
+```C++
+auto limit = std::size_t{5};
+auto filter = pipeline.make_stage<filter_stage>(limit, /* params */ );
+```
+
 Connecting stages is as trivial as passing the individual stages in the right order:
 
 ```C++
