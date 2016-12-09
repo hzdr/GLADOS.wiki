@@ -12,7 +12,7 @@ Welcome to the GLADOS wiki!
 
 ## CUDA C++ layer
 
-Allocators
+[Allocators](https://github.com/HZDR-FWDF/GLADOS/wiki/CUDA-allocators)
 
 Memory management
 
