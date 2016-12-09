@@ -54,7 +54,7 @@ pipeline.connect(source, h2d, filter, d2h, sink);
 To run the stages, exchange ``connect`` with ``run``:
 
 ```C++
-pipeline.run(source, host2device, filter, device2host, sink);
+pipeline.run(source, h2d, filter, d2h, sink);
 ```
 
 After launching the stage threads the ``run`` function immediately returns to the user, thus exposing asynchronous behaviour. Synchronization is done by calling the ``wait`` function:
