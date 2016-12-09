@@ -14,7 +14,7 @@ Welcome to the GLADOS wiki!
 
 [Allocators](https://github.com/HZDR-FWDF/GLADOS/wiki/CUDA-allocators)
 
-Memory management
+[Memory management](https://github.com/HZDR-FWDF/GLADOS/wiki/CUDA-memory-management)
 
 Synchronization policies
 
