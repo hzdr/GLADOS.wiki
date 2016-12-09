@@ -11,3 +11,13 @@ Welcome to the GLADOS wiki!
 [Using the memory pool](https://github.com/HZDR-FWDF/GLADOS/wiki/Using-the-memory-pool)
 
 ## CUDA C++ layer
+
+Allocators
+
+Memory management
+
+Synchronization policies
+
+Algorithms
+
+Utilities
